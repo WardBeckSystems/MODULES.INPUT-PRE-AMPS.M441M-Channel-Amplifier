@@ -16,5 +16,5 @@ These are the best Ward Beck Pre amps - Very very Neve like - big hammond transf
 
 Buyer pays all import charges if that applies
 
-![M441M - Channel Amplifier - 57143042 - 01.jpg](<M441M - Channel Amplifier - 57143042 - 01.jpg>)
-![M441M - Channel Amplifier - 57143042 - 02.jpg](<M441M - Channel Amplifier - 57143042 - 02.jpg>)
+![M441M - Channel Amplifier - 57143042 - 01.jpg](<57143042 - 01.jpg>)
+![M441M - Channel Amplifier - 57143042 - 02.jpg](<57143042 - 02.jpg>)

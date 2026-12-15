@@ -16,6 +16,6 @@ These are much better then the later Ward Beck pre's &nbsp;this is fairly easy t
 I have four more racked that I use everyday.&nbsp;
 Its a great vintage class A type feel with a honking big Canadian transformer.&nbsp;
 
-![M441M - Channel Amplifier - 12453523 - 01.jpg](<M441M - Channel Amplifier - 12453523 - 01.jpg>)
-![M441M - Channel Amplifier - 12453523 - 02.jpg](<M441M - Channel Amplifier - 12453523 - 02.jpg>)
-![M441M - Channel Amplifier - 12453523 - 03.jpg](<M441M - Channel Amplifier - 12453523 - 03.jpg>)
+![M441M - Channel Amplifier - 12453523 - 01.jpg](<12453523 - 01.jpg>)
+![M441M - Channel Amplifier - 12453523 - 02.jpg](<12453523 - 02.jpg>)
+![M441M - Channel Amplifier - 12453523 - 03.jpg](<12453523 - 03.jpg>)
