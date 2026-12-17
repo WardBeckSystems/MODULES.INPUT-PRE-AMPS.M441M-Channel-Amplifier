@@ -18,6 +18,8 @@ Ward-Beck Systems M441M, 1973|6. Wiki page: [M441M on WBSps.ca](https://wardbeck
 
 **For sale:** [5 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [12 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1973 - M441M - Channel Amplifier.pdf](MANUALS/1973%20-%20M441M%20-%20Channel%20Amplifier.pdf) page 2 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
